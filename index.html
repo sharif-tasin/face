@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090d">
+  <title>FORMA — An ASCII Portrait</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="intro" id="intro">
+    <div class="intro-mark">F<span>O</span>RMA</div>
+    <div class="intro-line"><i></i></div>
+    <p>TURNING AN IMAGE INTO A THOUSAND CHARACTERS</p>
+  </div>
+
+  <main class="site-shell" id="site">
+
+    <header class="topbar">
+      <a class="wordmark" href="#">F<span>O</span>RMA<span class="wordmark-dot">.</span></a>
+      <div class="top-note">
+        <span class="live-dot"></span>
+        INTERACTIVE PORTRAIT STUDY
+      </div>
+      <a class="top-link" href="#about">ABOUT <span>↗</span></a>
+    </header>
+
+    <section class="hero">
+
+      <div class="hero-copy">
+        <p class="eyebrow"><span>01</span> / DIGITAL PORTRAIT EXPERIMENT</p>
+
+        <h1>A face,<br><em>reimagined</em><span class="period">.</span></h1>
+
+        <p class="intro-copy">
+          One photograph. Thousands of tiny characters.
+          Move your cursor through the portrait and watch it come alive.
+        </p>
+
+        <div class="hero-actions">
+          <label class="upload-button" for="imageInput">
+            <span class="upload-icon">＋</span>
+            UPLOAD A PHOTO
+          </label>
+
+          <button class="text-button" id="resetButton">
+            RESET PORTRAIT <span>↺</span>
+          </button>
+
+          <input id="imageInput" type="file" accept="image/*" hidden>
+        </div>
+
+        <p class="privacy-note">
+          <span>◉</span> YOUR IMAGE STAYS IN THIS BROWSER
+        </p>
+      </div>
+
+      <div class="art-panel">
+
+        <div class="panel-top">
+          <span><i class="panel-dot"></i> LIVE CANVAS</span>
+          <span>ASCII / INTERACTIVE</span>
+        </div>
+
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="portraitCanvas"></canvas>
+
+          <div class="canvas-hint" id="canvasHint">
+            <span class="hint-cross">＋</span> MOVE YOUR CURSOR
+          </div>
+
+          <div class="canvas-loading" id="canvasLoading">
+            <span></span> GENERATING PORTRAIT
+          </div>
+        </div>
+
+        <div class="panel-bottom">
+          <span id="imageLabel">PORTRAIT_001.WEBP</span>
+          <span>MOVE TO DISTURB <b>✳</b></span>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div>
+        PIXEL BY PIXEL <b>✳</b>
+        CHARACTER BY CHARACTER <b>✳</b>
+        A DIFFERENT KIND OF PORTRAIT <b>✳</b>
+        PIXEL BY PIXEL <b>✳</b>
+        CHARACTER BY CHARACTER <b>✳</b>
+      </div>
+    </section>
+
+    <section class="details" id="about">
+
+      <div>
+        <p class="eyebrow"><span>02</span> / THE INTERACTION</p>
+        <h2>Not just an image.<br><em>A living texture.</em></h2>
+      </div>
+
+      <div class="detail-copy">
+        <p>
+          Every character is placed according to the light and shadow
+          in the original photograph. Bring your cursor close:
+          the characters tremble, scatter into particles, then
+          gently find their place again.
+        </p>
+
+        <div class="legend">
+          <span><i class="legend-dot dot-one"></i> FORM</span>
+          <span><i class="legend-dot dot-two"></i> MOTION</span>
+          <span><i class="legend-dot dot-three"></i> MEMORY</span>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <span>FORMA © 2026</span>
+      <span>MADE OF LIGHT, SPACE & CHARACTERS</span>
+      <a href="#">BACK TO TOP ↑</a>
+    </footer>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
